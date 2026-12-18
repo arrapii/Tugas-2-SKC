@@ -9,7 +9,7 @@ Download `Train_data.csv` dan `test_data.csv` dari [Kaggle](https://www.kaggle.c
 
 Menggunankan dataset sampel **10.000 baris** dari `Train_data.csv` (`random_state=42`).
 
-## Cara Jalanin
+## Cara Running
 ```bash
 pip install -r requirements.txt
 jupyter notebook understanding_intrusion_detection_reimpl.ipynb
